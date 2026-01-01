@@ -1,0 +1,27 @@
+[project]
+name = "ai-engineering-playground"
+version = "0.1.0"
+description = "Experimenting with LangChain deep agents, multi-agent workflows, and company research"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents>=0.1.0",
+    "langchain>=0.3.0",
+    "langgraph>=0.2.0",
+    "langchain-anthropic>=0.3.0",
+    "langchain-openai>=0.3.0",
+    "tavily-python>=0.5.0",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.27.0",
+    "markdownify>=0.13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipython",
+    "rich",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
