@@ -3,6 +3,9 @@
 .env.local
 .env.*.local
 
+# Job descriptions (optional - uncomment if you want to keep them private)
+# job_description.txt
+
 # Python
 __pycache__/
 *.py[cod]
@@ -51,3 +54,6 @@ htmlcov/
 
 # Logs
 *.log
+
+# Output files
+outputs/

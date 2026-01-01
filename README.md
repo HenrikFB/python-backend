@@ -57,8 +57,26 @@ src/
 | Script | Description |
 |--------|-------------|
 | `src/deep_agents/run_basic.py` | Basic deep agent - asks a simple question |
-| `src/deep_agents/run_researcher.py` | Input your job description, get company research |
+| `src/deep_agents/run_researcher.py` | Research company from job description |
 | `src/workflows/run_chain.py` | Placeholder for workflow experiments |
+
+### Using the Researcher
+
+**Easiest way (recommended):**
+1. Edit `job_description.txt` - delete old content, paste new job description
+2. Run: `uv run python research.py`
+
+**Alternative options:**
+```bash
+# Use default job_description.txt file
+uv run python src/deep_agents/run_researcher.py
+
+# Use a different file
+uv run python src/deep_agents/run_researcher.py my_job.txt
+
+# Interactive input (paste, then type '---END---')
+uv run python src/deep_agents/run_researcher.py --interactive
+```
 
 ## Links
 

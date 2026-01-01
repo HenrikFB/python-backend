@@ -1,0 +1,97 @@
+# Job Description File
+# 
+# Instructions:
+# 1. Delete everything below this line
+# 2. Paste your new job description
+# 3. Save the file
+# 4. Run: uv run python src/deep_agents/run_researcher.py
+#
+# Or just run: uv run python research.py
+#
+# ============================================
+# Paste your job description below:
+
+
+
+Junior Frontend Developer (Angular)
+FoodOp Copenhagen Full-time
+Salary Competitive
+We are looking for a Junior Frontend Developer to help build the best Digital Assistant for professional kitchens.
+
+Running a profitable and enjoyable foodservice business without sacrificing chef creativity is incredibly hard. FoodOp is on a mission to change that globally.
+
+More than 700 chefs across 550+ kitchens use FoodOp daily to manage recipes, menus, procurement, and reporting. And we’re just getting started.
+
+You will join our development team in Copenhagen, working closely with senior developers and designers, gradually taking on more ownership.
+
+
+
+About the Role
+As a Junior Frontend Developer, you will:
+
+Work on our Angular web application, extending existing functionality and implementing new features
+
+Learn best practices for frontend architecture, performance, and maintainability
+
+Participate in code reviews, pair programming, and technical discussions
+
+
+
+You are not expected to know everything from day one, but you are expected to be curious, open to feedback, and motivated to improve.
+
+
+
+What We’re Looking For
+We imagine that you:
+
+Are early in your frontend journey but already comfortable building and shipping features
+
+Have 1-2 years of experience with Typescript frontend development (professional, freelance, internships, or strong personal projects)
+
+Ideally have some exposure to Angular, or are motivated to learn it
+
+Are passionate about building intuitive, high-quality user experiences
+
+Are comfortable asking questions and receiving feedback
+
+Thrive in a team that challenges each other constructively
+
+
+
+Ways of Working
+We’re a small, talent-dense team, that values ownership, high velocity, and low-ego collaboration where everyone takes ownership of the codebase. Decisions are made through dialogue and alignment, and we value curiosity, continuous learning, and thoughtful problem-solving.
+
+As a Junior Frontend Developer, you’ll have a clear frontend focus and make a real impact on a critical part of the product, while receiving guidance and mentoring from senior developers.
+
+Our team works to high technical standards, using AI tools to prototype, explore, and ship faster.
+
+
+
+Tech stack
+Frontend: Angular and TypeScript, styled with Tailwind CSS
+
+APIs: RESTful services
+
+Backend: Python
+
+Version control & CI/CD: Git and GitLab pipelines
+
+Other technologies we use:
+
+Databases: Postgres, Elasticsearch, Redis
+
+Messaging & real-time: WebSocket
+
+DevOps & tooling: Docker, Helm, K9s
+
+Cloud & infrastructure: Azure Kubernetes Cluster
+
+
+
+How to apply
+We will review applications on an ongoing basis so please send your CV and relevant frontend work (e.g. GitHub, portfolio, or shipped products).
+
+We care more about how you think, build, and learn than how many years you’ve worked.
+
+We look forward to hearing from you!
+
